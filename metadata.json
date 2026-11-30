@@ -1,0 +1,8 @@
+{
+  "name": "Lumina",
+  "description": "A vibrant neon-and-pearl personal birthday reminder companion with a swipeable countdown deck, interactive calendar, smart Excel bulk import, quick wishes, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

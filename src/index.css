@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-pearl: #F8F9FC;
+  --color-pearl-elevated: #FFFFFF;
+  --color-pearl-subtle: #F1F3F9;
+  --color-ink: #111322;
+  --color-ink-muted: #5A607A;
+  --color-line: #E6E9F2;
+
+  --color-neon-magenta: #E6007A;
+  --color-neon-magenta-bright: #FF1E8E;
+  --color-neon-cyan: #00A8C6;
+  --color-neon-cyan-bright: #06D6F2;
+  --color-neon-violet: #7C3AED;
+  --color-neon-gold: #D97706;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-pearl);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-neon-magenta);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.neon-glow-magenta {
+  box-shadow:
+    0 12px 32px -10px rgba(230, 0, 122, 0.28),
+    0 4px 12px -4px rgba(17, 19, 34, 0.06);
+}
+
+.neon-glow-cyan {
+  box-shadow:
+    0 10px 26px -10px rgba(0, 168, 198, 0.25),
+    0 2px 8px -2px rgba(17, 19, 34, 0.05);
+}
+
+.pearl-card-shadow {
+  box-shadow:
+    0 14px 36px -16px rgba(17, 19, 34, 0.12),
+    0 2px 8px -2px rgba(17, 19, 34, 0.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
